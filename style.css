@@ -1,0 +1,298 @@
+*{font-family: "Arimo", sans-serif;
+    margin: 0px;
+    padding:5px;
+
+}
+.navbar
+{display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5%;
+    background-color: whilte;
+    box-shadow: 0px 1px 15px;
+
+
+}
+.left{
+    display: flex;
+    }
+.name{font-weight: 600;
+}
+.right{
+    display:flex;
+    justify-content:flex-end;
+ align-items: center;
+ padding: 10px 2%;
+ list-style: none;
+ text-decoration: none;
+}
+.list{
+    gap: 10px;
+   
+    color: black;
+    text-decoration: none;
+}
+.banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px;
+    gap: 40px;
+}
+
+.banner img {
+    width: 45%;
+    height: 400px;
+    object-fit: contain;
+}
+
+.head {
+    width: 50%;
+}
+
+.bannerhead {
+    font-size: 40px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.para {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.button {
+    padding: 12px 25px;
+    border: 1px solid;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: black;
+    color: white;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: black;
+    color: white;
+    transform: scale(1.05);
+}
+.products {
+    padding: 40px;
+}
+
+.productheading {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+.productcontainer {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.productcard {
+    width: 30%;
+    border: 1px solid;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
+.productcard img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.productcard h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.productcard p {
+    margin-bottom: 10px;
+}
+
+.productcard h4 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+.contact {
+    padding: 40px;
+}
+
+.contact h2 {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+.contactform {
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contactform label {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.contactform input,
+.contactform textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.contactform button {
+    align-self: center;
+    width: 150px;
+}
+.mobile {
+    padding: 40px 60px;
+}
+
+.footerwrapper {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.footerleft h3,
+.footerright h3 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.footerleft p {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.footericons {
+    display: flex;
+    gap: 20px;
+}
+
+.footericons a {
+    font-size: 25px;
+    color: black;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footericons a:hover {
+    color: grey;
+}
+
+.footercopyright {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 14px;
+}
+
+
+
+
+
+/* Mobile Responsiveness  */
+
+@media (max-width: 768px) {
+
+  
+
+    .banner {
+        flex-direction: column;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .banner img {
+        width: 100%;
+        height: 250px;
+    }
+
+    .head {
+        width: 100%;
+    }
+
+    .bannerhead {
+        font-size: 28px;
+    }
+
+    .para {
+        font-size: 16px;
+    }
+
+P
+
+
+    .products {
+        padding: 20px;
+    }
+
+    .productcontainer {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .productcard {
+        width: 100%;
+    }
+
+    .productcard img {
+        height: 180px;
+    }
+
+    .productheading {
+        font-size: 28px;
+    }
+
+
+
+
+    .contact {
+        padding: 20px;
+    }
+
+    .contactform {
+        width: 100%;
+    }
+
+    .contact h2 {
+        font-size: 28px;
+    }
+
+
+   
+
+    .mobile {
+        padding: 20px;
+    }
+
+    .footerwrapper {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footericons {
+        justify-content: center;
+    }
+
+    .footercopyright {
+        font-size: 12px;
+    }
+}
